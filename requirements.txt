@@ -1,0 +1,12 @@
+# Python 3.13 (tested with 3.13.12), CPU only
+tensorflow==2.21.0      # deep learning (includes Keras)
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn            # baselines and metrics
+scipy                   # McNemar (binomial) test
+ImageHash               # perceptual hashes for the duplicate check
+Pillow
+certifi                 # SSL certificates for downloading ImageNet weights on macOS
+ipykernel               # run the notebook in Jupyter or VS Code

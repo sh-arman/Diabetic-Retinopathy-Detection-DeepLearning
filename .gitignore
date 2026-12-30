@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# dataset: download it from Kaggle (see README)
+data/*
+!data/README.txt
+
+# trained weights: too large for GitHub, recreated by the notebook
+*.keras
+
+# written by the notebook when it runs
+ml_pipeline/.guard_state.json

@@ -1,0 +1,97 @@
+{
+  "schema_version": "1",
+  "created": "2026-11-29",
+  "shape": {
+    "n_rows": 3662,
+    "n_cols": 5,
+    "memory_mb": 0.32,
+    "sampled": false,
+    "sample_rows": null
+  },
+  "target": {
+    "name": "label",
+    "task": "binary",
+    "n_classes": 2,
+    "class_balance": {
+      "1": 0.5071,
+      "0": 0.4929
+    },
+    "minority_frac": 0.4929
+  },
+  "columns": {
+    "id_code": {
+      "kind": "id",
+      "missing_frac": 0.0,
+      "n_unique": 3662,
+      "unique_frac": 1.0
+    },
+    "grade": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 5,
+      "unique_frac": 0.0014,
+      "min": 0.0,
+      "median": 1.0,
+      "max": 4.0,
+      "skew": 0.7921,
+      "outlier_frac": 0.0
+    },
+    "grade_name": {
+      "kind": "categorical",
+      "missing_frac": 0.0,
+      "n_unique": 5,
+      "unique_frac": 0.0014,
+      "n_levels": 5,
+      "top": {
+        "No_DR": 0.4929,
+        "Moderate": 0.2728,
+        "Mild": 0.101,
+        "Proliferate_DR": 0.0806,
+        "Severe": 0.0527
+      }
+    },
+    "path": {
+      "kind": "id",
+      "missing_frac": 0.0,
+      "n_unique": 3662,
+      "unique_frac": 1.0
+    },
+    "label": {
+      "kind": "numeric",
+      "missing_frac": 0.0,
+      "n_unique": 2,
+      "unique_frac": 0.0005,
+      "min": 0.0,
+      "median": 1.0,
+      "max": 1.0,
+      "skew": -0.0284,
+      "outlier_frac": 0.0
+    }
+  },
+  "duplicates": {
+    "exact_row_frac": 0.0
+  },
+  "constant_columns": [],
+  "high_cardinality_categoricals": [],
+  "datetime_columns": [],
+  "time_col": null,
+  "group_col": null,
+  "entity_candidates": [],
+  "leakage_suspects": [
+    {
+      "column": "grade_name",
+      "reason": "predicts target with 100% purity"
+    }
+  ],
+  "traits": {
+    "n_rows": 3662,
+    "n_features": 4,
+    "task": "binary",
+    "minority_frac": 0.4929,
+    "has_datetime": false,
+    "has_groups": false,
+    "small_data": true,
+    "imbalanced": false,
+    "high_card_categoricals": []
+  }
+}
