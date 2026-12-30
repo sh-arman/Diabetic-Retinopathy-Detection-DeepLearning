@@ -12,7 +12,7 @@ This repository holds the code, data links, data splits, saved results and figur
 ## 1. Repository contents
 
 ```
-Diabetic-Retinopathy-Detection-ML/
+Diabetic-Retinopathy-Detection-DeepLearning/
 ├── requirements.txt             Python packages needed to run the code
 ├── diabetic.ipynb               main notebook: all analysis, with every output and figure kept
 ├── ml_pipeline/
@@ -70,8 +70,8 @@ The files in `splits/` list exactly which photos went into training, validation 
 Tested on a MacBook with Apple silicon, CPU only, Python 3.13.12 and TensorFlow 2.21.0. No GPU is needed.
 
 ```bash
-git clone https://github.com/sh-arman/Diabetic-Retinopathy-Detection-ML.git
-cd Diabetic-Retinopathy-Detection-ML
+git clone https://github.com/sh-arman/Diabetic-Retinopathy-Detection-DeepLearning.git
+cd Diabetic-Retinopathy-Detection-DeepLearning
 python3 -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
