@@ -1,0 +1,8 @@
+{
+  "model": "InceptionV3",
+  "cutoff": 0.38,
+  "val_AUC": 0.9822276236774379,
+  "val_F1": 0.9483747609942639,
+  "epochs": 15,
+  "seconds": 1252
+}

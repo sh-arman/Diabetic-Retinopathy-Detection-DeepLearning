@@ -1,0 +1,16 @@
+{
+  "cutoffs": {
+    "Custom CNN": 0.77,
+    "MobileNetV2": 0.39,
+    "ResNet50": 0.47,
+    "InceptionV3": 0.54,
+    "VGG16": 0.44
+  },
+  "sha256": {
+    "resnet50": "eac69ccdbb4a3b355a3b23cdae47202eae294db0adcb2b6fd3044dcd4f335b38",
+    "inceptionv3": "b6dbd93edc4984ce99b6c52d7d95c2a1591f98339b7227cf2b54cab53f3c0d8d",
+    "vgg16": "e3eafdf8bb489590f659d09db2a1eeea590818e71cbf3cb92194ffe2d0fd4b3f",
+    "mobilenetv2": "320885ba116b415cd75d173b04b214512945ff3a9347ff7d599c66aa86cc48e0",
+    "custom_cnn": "6d09be19ba2ad2bcc2a8bf7bc5e50ec8fb2356bbfc2f0f308969cddccb88f232"
+  }
+}

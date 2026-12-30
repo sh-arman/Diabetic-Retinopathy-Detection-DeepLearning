@@ -1,0 +1,8 @@
+{
+  "model": "MobileNetV2",
+  "cutoff": 0.17,
+  "val_AUC": 0.9765084358021162,
+  "val_F1": 0.9340866290018832,
+  "epochs": 9,
+  "seconds": 348
+}

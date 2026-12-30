@@ -1,0 +1,10 @@
+comparison,AUC,accuracy
+ResNet50: retrained - paper,+23.1 [19.3 to 26.8],+23.0 [19.3 to 26.8]
+InceptionV3: retrained - paper,+14.1 [10.3 to 18.0],+5.2 [2.6 to 7.7]
+VGG16: retrained - paper,+21.7 [18.0 to 25.6],+8.6 [6.1 to 11.1]
+MobileNetV2: retrained - paper,+18.5 [14.4 to 22.5],+3.9 [1.4 to 6.4]
+Custom CNN: retrained - paper,+16.0 [12.6 to 19.6],-8.7 [-13.3 to -4.1]
+"ResNet50 - Custom CNN, both retrained",+19.5 [15.6 to 23.3],+19.0 [15.4 to 22.7]
+"InceptionV3 - Custom CNN, both retrained",+11.7 [7.5 to 15.8],+13.8 [10.1 to 17.5]
+"VGG16 - Custom CNN, both retrained",+14.6 [11.0 to 18.3],+16.4 [12.8 to 20.4]
+"MobileNetV2 - Custom CNN, both retrained",+11.5 [8.1 to 14.8],+13.2 [9.9 to 16.8]
