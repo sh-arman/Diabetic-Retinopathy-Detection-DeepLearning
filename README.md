@@ -13,7 +13,7 @@ This repository holds the code (one notebook), data links, data splits, saved re
 
 ```
 Diabetic-Retinopathy-Detection-DeepLearning/
-├── notebook.ipynb            the complete study: all code, with its outputs
+├── dr.ipynb                  the complete study: all code, with its outputs
 ├── requirements.txt          Python packages
 ├── REFACTORING_REPORT.md     what changed when the code was merged into one notebook
 ├── data/                     photographs (not included, see section 2)
@@ -59,9 +59,9 @@ source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-**VS Code:** open this folder, open `notebook.ipynb`, choose the `.venv` kernel and press **Run All**.
+**VS Code:** open this folder, open `dr.ipynb`, choose the `.venv` kernel and press **Run All**.
 
-**Google Colab:** upload this folder to Google Drive as `MyDrive/DR Project`, open `notebook.ipynb` from there and run all cells. If the folder has another name, correct the path in Cell 1. Colab was not tested. It uses its own package versions, so results can differ slightly.
+**Google Colab:** upload this folder to Google Drive as `MyDrive/DR Project`, open `dr.ipynb` from there and run all cells. If the folder has another name, correct the path in Cell 1. Colab was not tested. It uses its own package versions, so results can differ slightly.
 
 With the default settings, the notebook loads the trained networks and repeats every evaluation (about 22 minutes the first time). New results go to `output/`, and the files in `results/` and `figures/` are never changed. The last cell compares the new results with the verified ones.
 

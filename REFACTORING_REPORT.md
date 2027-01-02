@@ -1,12 +1,12 @@
 # Refactoring report
 
-The project's code was merged into one notebook, `notebook.ipynb`, on 2 January 2027. No scientific method was changed.
+The project's code was merged into one notebook, `dr.ipynb`, on 2 January 2027. No scientific method was changed.
 
 ## Before and after
 
 | | Before | After |
 |---|---|---|
-| Notebooks | 1 (`diabetic.ipynb`) | 1 (`notebook.ipynb`) |
+| Notebooks | 1 (`diabetic.ipynb`) | 1 (`dr.ipynb`) |
 | Python files | 19 | 0 |
 | Lines of code | about 2,900 | about 1,000 |
 | Order of execution | notebook, then scripts by hand in several folders | run all cells from top to bottom |
