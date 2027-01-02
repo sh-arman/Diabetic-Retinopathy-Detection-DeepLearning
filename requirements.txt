@@ -2,11 +2,12 @@
 tensorflow==2.21.0      # deep learning (includes Keras)
 numpy
 pandas
+scipy                   # exact McNemar test
+scikit-learn            # baselines, random forests and metrics
 matplotlib
 seaborn
-scikit-learn            # baselines and metrics
-scipy                   # McNemar (binomial) test
-ImageHash               # perceptual hashes for the duplicate check
+opencv-python           # photograph filtering and outlines
 Pillow
-certifi                 # SSL certificates for downloading ImageNet weights on macOS
-ipykernel               # run the notebook in Jupyter or VS Code
+ImageHash               # perceptual hashes for the duplicate check
+certifi                 # certificates for downloading the ImageNet weights on a Mac
+ipykernel               # runs the notebook in VS Code or Jupyter

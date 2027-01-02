@@ -3,12 +3,16 @@
 __pycache__/
 .ipynb_checkpoints/
 
-# dataset: download it from Kaggle (see README)
+# dataset: see README, section 2
 data/*
 !data/README.txt
 
 # trained weights: too large for GitHub, recreated by the notebook
 *.keras
 
-# written by the notebook when it runs
-ml_pipeline/.guard_state.json
+# made by the notebook when it runs
+output/
+output_quick/
+
+# holds dataset photographs
+figures/fig7_outline.png
